@@ -9,7 +9,6 @@
 <br><br>
 
 <a href="https://adamisa.dev"><img src="https://img.shields.io/badge/Portfolio-cd18c7?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/TON-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-7b2ff7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:adam.ammar7820@gmail.com"><img src="https://img.shields.io/badge/Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=cd18c7" alt="Contact" /></a>
 
 </div>
