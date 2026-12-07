@@ -1,10 +1,4 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:7b2ff7,100:cd18c7&text=Adam%20A.&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=ChampiEZ%20%C2%B7%20Dev%20%C2%B7%20Paris&descAlignY=60&descSize=18&animation=fadeIn" alt="Adam A." width="100%" />
-
-<a href="https://github.com/ChampiEZ">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=CD18C7&center=true&vCenter=true&width=640&lines=Je+code+des+sites+sur-mesure;Des+jeux+qui+font+marrer+les+potes;De+l'AR+pour+apprendre+les+premiers+secours;Dispo+pour+de+nouvelles+missions" alt="Typing SVG" />
-</a>
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:7b2ff7,100:cd18c7" alt="" width="100%" />
 
 <br><br>
 
