@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="/umbrella-3d.svg" alt="" width="100%" />
+<img src="/hitman-3d.svg" alt="" width="100%" />
 
 <br>
 
