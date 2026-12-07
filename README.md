@@ -61,10 +61,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChampiEZ&bg_color=0d1117&color=cd18c7&line=cd18c7&point=ffffff&area=true&area_color=cd18c7&hide_border=true" alt="Activité" width="100%" />
-
-<br><br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChampiEZ/ChampiEZ/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChampiEZ/ChampiEZ/output/github-snake.svg" />
