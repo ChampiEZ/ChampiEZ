@@ -15,47 +15,6 @@
 
 <br>
 
-## ⚡ Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,html,css,tailwind,git,figma&theme=dark" alt="Stack" />
-
-</div>
-
-<br>
-
-## 🚀 Projets
-
-<table align="center">
-  <tr>
-    <td>
-      <a href="https://github.com/ChampiEZ/TikTok-Roulette-Showcase">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChampiEZ&repo=TikTok-Roulette-Showcase&theme=transparent&title_color=cd18c7&text_color=c9d1d9&icon_color=cd18c7&border_color=30363d" alt="TikTok Roulette" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/ChampiEZ/BENG-FERMETURES-Showcase">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChampiEZ&repo=BENG-FERMETURES-Showcase&theme=transparent&title_color=cd18c7&text_color=c9d1d9&icon_color=cd18c7&border_color=30363d" alt="BENG Fermetures" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/ChampiEZ/Portfolio-Showcase">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChampiEZ&repo=Portfolio-Showcase&theme=transparent&title_color=cd18c7&text_color=c9d1d9&icon_color=cd18c7&border_color=30363d" alt="Portfolio" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/ChampiEZ/AR-Gestes1erSecours-Showcase">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChampiEZ&repo=AR-Gestes1erSecours-Showcase&theme=transparent&title_color=cd18c7&text_color=c9d1d9&icon_color=cd18c7&border_color=30363d" alt="AR Gestes 1er Secours" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<br>
-
 ## 📈 Activité
 
 <div align="center">
