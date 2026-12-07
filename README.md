@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="/hitman-3d.svg" alt="" width="100%" />
+<img src="./hero-3d.svg" alt="" width="100%" />
 
 <br>
 
