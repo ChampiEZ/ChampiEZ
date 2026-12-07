@@ -8,64 +8,19 @@
 
 <br><br>
 
-<a href="https://TON-PORTFOLIO.fr"><img src="https://img.shields.io/badge/Portfolio-cd18c7?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+<a href="https://adamisa.dev"><img src="https://img.shields.io/badge/Portfolio-cd18c7?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/TON-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-7b2ff7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:TON-EMAIL"><img src="https://img.shields.io/badge/Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=cd18c7" alt="Contact" /></a>
+<a href="mailto:adam.ammar7820@gmail.com"><img src="https://img.shields.io/badge/Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=cd18c7" alt="Contact" /></a>
 
 </div>
 
 <br>
 
-## ⚡ Stack
+## 🏙️ Ma ville de contributions
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,html,css,tailwind,git,figma&theme=dark" alt="Stack" />
-
-</div>
-
-<br>
-
-## 🚀 Projets
-
-<table align="center">
-  <tr>
-    <td>
-      <a href="https://github.com/ChampiEZ/TikTok-Roulette-Showcase">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChampiEZ&repo=TikTok-Roulette-Showcase&theme=transparent&title_color=cd18c7&text_color=c9d1d9&icon_color=cd18c7&border_color=30363d" alt="TikTok Roulette" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/ChampiEZ/BENG-FERMETURES-Showcase">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChampiEZ&repo=BENG-FERMETURES-Showcase&theme=transparent&title_color=cd18c7&text_color=c9d1d9&icon_color=cd18c7&border_color=30363d" alt="BENG Fermetures" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/ChampiEZ/Portfolio-Showcase">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChampiEZ&repo=Portfolio-Showcase&theme=transparent&title_color=cd18c7&text_color=c9d1d9&icon_color=cd18c7&border_color=30363d" alt="Portfolio" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/ChampiEZ/AR-Gestes1erSecours-Showcase">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChampiEZ&repo=AR-Gestes1erSecours-Showcase&theme=transparent&title_color=cd18c7&text_color=c9d1d9&icon_color=cd18c7&border_color=30363d" alt="AR Gestes 1er Secours" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-## 📈 Activité
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChampiEZ/ChampiEZ/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChampiEZ/ChampiEZ/output/github-snake.svg" />
-  <img alt="snake qui mange mes contributions" src="https://raw.githubusercontent.com/ChampiEZ/ChampiEZ/output/github-snake.svg" />
-</picture>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Mes contributions en 3D" width="100%" />
 
 </div>
 
